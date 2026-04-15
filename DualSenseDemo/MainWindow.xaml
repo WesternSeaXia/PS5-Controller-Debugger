@@ -1,7 +1,7 @@
 ﻿<Window x:Class="DualSenseDemo.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="PS5 扳机控制器 dotNet飞鸽" Height="680" Width="720" 
+        Title="PS5 扳机控制器 dotNet大王" Height="680" Width="720" 
         Background="#F8F9FA" FontFamily="Segoe UI, Microsoft YaHei"
         TextOptions.TextFormattingMode="Display"
         TextOptions.TextRenderingMode="ClearType"
