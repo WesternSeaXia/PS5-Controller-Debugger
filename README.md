@@ -2,115 +2,7 @@
 
 English | 中文
 
-------
 
-<a name="english"></a>
-
-## 🇬🇧 English
-
-A modern WPF desktop application for configuring and testing **adaptive trigger effects** on the Sony PS5 DualSense controller.
-Built with **.NET 10** and the [Wujek_Dualsense_API](https://github.com/WujekTiger/Dualsense_API) library.
-
-<p align="center"> <img src="screenshots/main.png" alt="Main UI" width="720"/> </p>
-
-### ✨ Features
-
-- **Auto‑detect & connect** to your DualSense controller (USB / Bluetooth)
-- **Independent control** for **L2** and **R2** triggers
-- **Four trigger modes** per trigger:
-  - 🔇 **Off** – No resistance
-  - 📏 **Rigid** – Constant force feedback (resistance)
-  - 🔫 **Pulse** – Single‑shot kickback
-  - 🪚 **Machine** – Full‑auto vibration with adjustable frequency & amplitude
-- **Real‑time parameter tuning** via sliders:
-  - Start / End position (0 – 255)
-  - Force / Amplitude
-  - Fire rate (for Machine mode)
-- **Clean, modern UI** with card‑style layout and lightbar feedback
-- **Instant effect preview** – changes apply immediately while the controller is connected
-
-### 📦 Requirements
-
-- Windows 10 / 11 (x64)
-- [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
-- A **Sony PS5 DualSense** controller connected via USB or Bluetooth
-- [ViGEmBus](https://github.com/nefarius/ViGEmBus) driver (required for full haptic feedback)
-
-### 🚀 Getting Started
-
-1. **Clone the repository**
-
-   bash
-
-   ```
-   git clone https://github.com/yourusername/DualSenseDemo.git
-   cd DualSenseDemo
-   ```
-
-   
-
-2. **Open the solution** in Visual Studio 2022 (or later)
-   The project targets `.NET 10.0`.
-
-3. **Restore NuGet packages** – the main dependency is:
-
-   - `Wujek_Dualsense_API`
-
-4. **Build & Run** (`F5`)
-
-> ⚠️ Make sure your DualSense controller is connected **before** launching the app, or click **"查找并连接设备"** after connecting.
-
-### 🕹️ How to Use
-
-| Step | Action                                                       |
-| :--- | :----------------------------------------------------------- |
-| 1️⃣    | Connect your DualSense controller to the PC.                 |
-| 2️⃣    | Click **"查找并连接设备"** (Find and connect). The status badge turns green. |
-| 3️⃣    | Choose a mode for **L2** or **R2** from the dropdown.        |
-| 4️⃣    | Adjust sliders to fine‑tune the trigger behaviour.           |
-| 5️⃣    | Press the physical triggers – **feel the difference!**       |
-
-### 🧩 Under the Hood
-
-The app wraps calls to the excellent `Wujek_Dualsense_API` by **WujekTiger**.
-It translates UI selections into proper `TriggerType.TriggerModes` and byte‑level parameters:
-
-csharp
-
-```
-// Example: Rigid mode for left trigger
-_controller.SetLeftTrigger(TriggerType.TriggerModes.Rigid, start, end, force, 0, 0, 0, 0);
-```
-
-
-
-All trigger updates are sent in real time as you move the sliders.
-
-### 📸 Screenshots
-
-<table align="center"> <tr> <td align="center"><b>Connected Status</b></td> <td align="center"><b>Trigger Configuration</b></td> </tr> <tr> <td align="center"><img src="./screenshots/connected.png" alt="Connected" width="300"/></td> <td align="center"><img src="./screenshots/settings.png" alt="Settings" width="300"/></td> </tr> </table>
-
-### 🛠️ Troubleshooting
-
-- **Controller not found?**
-  - Ensure it is connected via USB or paired via Bluetooth.
-  - Try unplugging and re‑plugging the controller.
-  - Make sure no other application is exclusively using the controller.
-- **Trigger effect not working?**
-  - Verify that the `ViGEmBus` driver is installed (check Device Manager → `Virtual Gamepad Emulation Bus`).
-  - Some older Bluetooth adapters may have limited functionality – use USB for the best experience.
-
-### 📄 License
-
-This project is licensed under the **MIT License** – see the [LICENSE](https://license/) file for details.
-The underlying `Wujek_Dualsense_API` is also MIT‑licensed.
-
-### ⭐ Support the Project
-
-If you find this tool useful, **please give it a star ⭐** on GitHub!
-It helps others discover the project and motivates further development.
-
-Pull requests are welcome – feel free to improve the UI, add new trigger modes, or translate into more languages.
 
 ------
 
@@ -225,3 +117,113 @@ _controller.SetLeftTrigger(TriggerType.TriggerModes.Rigid, start, end, force, 0,
 ------
 
 **Happy gaming! 🎉 / 游戏愉快！🎉**
+
+------
+
+<a name="english"></a>
+
+## 🇬🇧 English
+
+A modern WPF desktop application for configuring and testing **adaptive trigger effects** on the Sony PS5 DualSense controller.
+Built with **.NET 10** and the [Wujek_Dualsense_API](https://github.com/WujekTiger/Dualsense_API) library.
+
+<p align="center"> <img src="screenshots/main.png" alt="Main UI" width="720"/> </p>
+
+### ✨ Features
+
+- **Auto‑detect & connect** to your DualSense controller (USB / Bluetooth)
+- **Independent control** for **L2** and **R2** triggers
+- **Four trigger modes** per trigger:
+  - 🔇 **Off** – No resistance
+  - 📏 **Rigid** – Constant force feedback (resistance)
+  - 🔫 **Pulse** – Single‑shot kickback
+  - 🪚 **Machine** – Full‑auto vibration with adjustable frequency & amplitude
+- **Real‑time parameter tuning** via sliders:
+  - Start / End position (0 – 255)
+  - Force / Amplitude
+  - Fire rate (for Machine mode)
+- **Clean, modern UI** with card‑style layout and lightbar feedback
+- **Instant effect preview** – changes apply immediately while the controller is connected
+
+### 📦 Requirements
+
+- Windows 10 / 11 (x64)
+- [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+- A **Sony PS5 DualSense** controller connected via USB or Bluetooth
+- [ViGEmBus](https://github.com/nefarius/ViGEmBus) driver (required for full haptic feedback)
+
+### 🚀 Getting Started
+
+1. **Clone the repository**
+
+   bash
+
+   ```
+   git clone https://github.com/yourusername/DualSenseDemo.git
+   cd DualSenseDemo
+   ```
+
+   
+
+2. **Open the solution** in Visual Studio 2022 (or later)
+   The project targets `.NET 10.0`.
+
+3. **Restore NuGet packages** – the main dependency is:
+
+   - `Wujek_Dualsense_API`
+
+4. **Build & Run** (`F5`)
+
+> ⚠️ Make sure your DualSense controller is connected **before** launching the app, or click **"查找并连接设备"** after connecting.
+
+### 🕹️ How to Use
+
+| Step | Action                                                       |
+| :--- | :----------------------------------------------------------- |
+| 1️⃣    | Connect your DualSense controller to the PC.                 |
+| 2️⃣    | Click **"查找并连接设备"** (Find and connect). The status badge turns green. |
+| 3️⃣    | Choose a mode for **L2** or **R2** from the dropdown.        |
+| 4️⃣    | Adjust sliders to fine‑tune the trigger behaviour.           |
+| 5️⃣    | Press the physical triggers – **feel the difference!**       |
+
+### 🧩 Under the Hood
+
+The app wraps calls to the excellent `Wujek_Dualsense_API` by **WujekTiger**.
+It translates UI selections into proper `TriggerType.TriggerModes` and byte‑level parameters:
+
+csharp
+
+```
+// Example: Rigid mode for left trigger
+_controller.SetLeftTrigger(TriggerType.TriggerModes.Rigid, start, end, force, 0, 0, 0, 0);
+```
+
+
+
+All trigger updates are sent in real time as you move the sliders.
+
+### 📸 Screenshots
+
+<table align="center"> <tr> <td align="center"><b>Connected Status</b></td> <td align="center"><b>Trigger Configuration</b></td> </tr> <tr> <td align="center"><img src="./screenshots/connected.png" alt="Connected" width="300"/></td> <td align="center"><img src="./screenshots/settings.png" alt="Settings" width="300"/></td> </tr> </table>
+
+### 🛠️ Troubleshooting
+
+- **Controller not found?**
+  - Ensure it is connected via USB or paired via Bluetooth.
+  - Try unplugging and re‑plugging the controller.
+  - Make sure no other application is exclusively using the controller.
+- **Trigger effect not working?**
+  - Verify that the `ViGEmBus` driver is installed (check Device Manager → `Virtual Gamepad Emulation Bus`).
+  - Some older Bluetooth adapters may have limited functionality – use USB for the best experience.
+
+### 📄 License
+
+This project is licensed under the **MIT License** – see the [LICENSE](https://license/) file for details.
+The underlying `Wujek_Dualsense_API` is also MIT‑licensed.
+
+### ⭐ Support the Project
+
+If you find this tool useful, **please give it a star ⭐** on GitHub!
+It helps others discover the project and motivates further development.
+
+Pull requests are welcome – feel free to improve the UI, add new trigger modes, or translate into more languages.
